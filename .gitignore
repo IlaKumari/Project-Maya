@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.venv/
+backend/.venv/
+backend/uploads/
+backend/maya.db
+.env
+.env.*
