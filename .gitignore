@@ -6,3 +6,5 @@ backend/uploads/
 backend/maya.db
 .env
 .env.*
+.pycache/
+__pycache__/
